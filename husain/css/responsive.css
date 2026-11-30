@@ -25,6 +25,13 @@
     .about-content {
         padding: 60px 0;
     }
+	.about-image-col {
+        padding: 0 15px 40px;
+        width: 100%;
+    }
+    .about-image-wrap {
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
     .pdl-80{ padding-left: 0 }
     .contact-info,
     .contact-form {
